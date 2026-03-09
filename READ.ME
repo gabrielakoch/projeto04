@@ -1,0 +1,16 @@
+🧠 Reflexões sobre o Projeto
+Problemas com Histórico muito longo:
+
+Custo: O envio de milhares de tokens a cada nova pergunta encarece a operação da API.
+
+Latência: O modelo demora mais para processar e gerar a resposta.
+
+Janela de Contexto: Todo LLM tem um limite máximo de "memória". Se exceder, ele começa a esquecer o início da conversa.
+
+Funções Python vs LLM:
+
+Algumas tarefas (como cálculos matemáticos ou geração de senhas aleatórias) exigem determinismo. LLMs são probabilísticos e podem "alucinar" um resultado de IMC errado, enquanto o Python sempre dará o valor exato.
+
+Riscos de Decisão da IA sobre Funções:
+
+A IA pode interpretar errado a intenção do usuário e chamar uma função com parâmetros absurdos (ex: altura de 500 metros), o que pode travar o sistema se não houver tratamento de erros.
